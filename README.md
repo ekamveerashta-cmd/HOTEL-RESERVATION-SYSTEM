@@ -68,26 +68,6 @@ CodeAlpha_HotelReservationSystem
 ├── bookings.txt
 └── README.md
 
-
-## ▶️ How to Run
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/mokshakamra/CodeAlpha_HotelReservationSystem.git
-```
-
-### Open in IntelliJ IDEA
-
-Import the project and configure JDK 17 or later.
-
-### Run the Application
-
-```bash
-javac Main.java
-java Main
-```
-
 ---
 
 ## 🖥️ Application Flow
