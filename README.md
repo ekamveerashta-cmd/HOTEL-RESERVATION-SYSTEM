@@ -2,7 +2,7 @@ HotelReservationSystem
 
 ## 📌 Overview
 
-Hotel Reservation System is a Java-based console application developed as part of the CodeAlpha Java Programming Internship. The application allows hotel administrators to manage room bookings, reservations, cancellations, and revenue records through a secure login system. It also supports file handling for storing reservation data, ensuring persistence between program executions.
+Hotel Reservation System is a Java-based console application . The application allows hotel administrators to manage room bookings, reservations, cancellations, and revenue records through a secure login system. It also supports file handling for storing reservation data, ensuring persistence between program executions.
 
 ## 🚀 Features
 
