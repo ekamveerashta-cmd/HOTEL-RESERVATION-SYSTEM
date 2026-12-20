@@ -131,9 +131,3 @@ Through this project, I gained practical experience in:
 - Role-Based Access Control (Admin/User)
 
 ---
-
-## 👨‍💻 Author
-
-Moksha Kamra
-
-B.Tech Undergraduate | Java Developer | CodeAlpha Java Programming Intern
